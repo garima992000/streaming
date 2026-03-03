@@ -1,0 +1,298 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+html, body, #root {
+  height: 100%;
+  background-color: #F0F3F8;
+}
+
+/* Full Screen */
+.screen {
+  height: 100vh;
+  width: 100%;
+  position: relative;
+  background: #f3f6fb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Blue Top Section */
+.top-section {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 45%;
+  background: linear-gradient(135deg, #4f8dfd, #2563eb);
+  border-radius: 30px;
+
+}
+
+/* White Card */
+.card {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  background: white;
+  border-radius: 30px;
+  padding: 30px 25px 35px 25px;
+  text-align: center;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+  z-index: 2;
+}
+
+/* Illustration */
+.illustration {
+  margin-top: -70px;
+  margin-bottom: 15px;
+}
+
+.illustration img {
+  width: 100px;
+}
+
+/* Text */
+.card h2 {
+  font-size: 22px;
+  margin-bottom: 8px;
+  color: #1d2b53;
+}
+
+.card p {
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  background: #f8fafc;
+  outline: none;
+  transition: 0.3s;
+}
+
+.card input:focus {
+  border-color: #2563eb;
+  background: white;
+}
+
+/* Forgot */
+.forgot {
+  text-align: right;
+  font-size: 12px;
+  color: #2563eb;
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+/* Button */
+.login-btn {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(to right, #4f8dfd, #2563eb);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.3);
+}
+
+/* Divider */
+.divider {
+  margin: 20px 0;
+  font-size: 12px;
+  color: #999;
+}
+
+/* Social */
+.social {
+  display: flex;
+  gap: 10px;
+}
+
+.social button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  background: #f9fafb;
+  cursor: pointer;
+}
+
+.social button:hover {
+  background: #eef2ff;
+}
+
+/* Bottom text */
+.bottom-text {
+  margin-top: 20px;
+  font-size: 13px;
+}
+
+.bottom-text span {
+  color: #2563eb;
+  font-weight: 500;
+  cursor: pointer;
+}* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+/* Full Screen */
+.screen {
+  height: 100vh;
+  width: 100%;
+  position: relative;
+  background: #f3f6fb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Blue Top Section */
+.top-section {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 45%;
+  background: linear-gradient(135deg, #4f8dfd, #2563eb);
+}
+
+/* White Card */
+.card {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  background: white;
+  border-radius: 30px;
+  padding: 30px 25px 35px 25px;
+  text-align: center;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+  z-index: 2;
+}
+
+/* Illustration */
+.illustration {
+  margin-top: -70px;
+  margin-bottom: 15px;
+}
+
+.illustration img {
+  width: 100px;
+}
+
+/* Text */
+.card h2 {
+  font-size: 22px;
+  margin-bottom: 8px;
+  color: #1d2b53;
+}
+
+.card p {
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  background: #f8fafc;
+  outline: none;
+  transition: 0.3s;
+}
+
+.card input:focus {
+  border-color: #2563eb;
+  background: white;
+}
+
+/* Forgot */
+.forgot {
+  text-align: right;
+  font-size: 12px;
+  color: #2563eb;
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+/* Button */
+.login-btn {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(to right, #4f8dfd, #2563eb);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.3);
+}
+
+/* Divider */
+.divider {
+  margin: 20px 0;
+  font-size: 12px;
+  color: #999;
+}
+
+/* Social */
+.social {
+  display: flex;
+  gap: 10px;
+}
+
+.social button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  background: #f9fafb;
+  cursor: pointer;
+}
+
+.social button:hover {
+  background: #eef2ff;
+}
+
+/* Bottom text */
+.bottom-text {
+  margin-top: 20px;
+  font-size: 13px;
+}
+
+.bottom-text span {
+  color: #2563eb;
+  font-weight: 500;
+  cursor: pointer;
+}
